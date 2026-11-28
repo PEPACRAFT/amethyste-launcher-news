@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-11-28T23:01:32.907Z",
+  "updatedAt": "2026-11-28T23:37:20.852Z",
   "items": [
+    {
+      "id": "news-dcdfe8f4-6755-4308-aef2-dab3980f5cef",
+      "title": "Nouveau système de garde-robe",
+      "summary": "Une jolie animation vous téléportera dans une grotte aménagée en dressing. Equipez vous de vos accessoires préférés : sacs à dos, chapeaux et ballons.",
+      "content": "En entrant dans cette grotte, vous serez téléportez avec une jolie animation dans une grotte réaménager en dressing. une fois dedans, vous pourrez vous équiper de vos costume préféré. sac à dis, chapeau et ballon y figure. a vous de vous amuser maintenant.",
+      "imageUrl": "https://raw.githubusercontent.com/PEPACRAFT/amethyste-launcher-news/main/images/news/6c093cbf-895d-4914-9f4c-25ea69a6a37b.png",
+      "accent": "purple",
+      "publishedAt": "2026-11-28T23:37:20.851Z",
+      "published": true
+    },
     {
       "id": "news-aaad52b5-4077-4afe-a2e9-485fdc4020de",
       "title": "Bêta en aproche",
