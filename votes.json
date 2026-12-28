@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2026-12-28T22:06:09.158Z",
+  "updatedAt": "2026-12-28T22:06:39.095Z",
   "votes": {
     "itzjustaxis": {
       "serveur-prive": 1798492748,
       "serveur-minecraft": 1798492738
     },
     "pepacraft": {
-      "serveur-prive": 1798495567
+      "serveur-prive": 1798495567,
+      "serveur-minecraft": 1798495594
     }
   }
 }
