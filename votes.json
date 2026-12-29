@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T15:36:27.429Z",
+  "updatedAt": "2026-12-29T15:36:37.410Z",
   "votes": {
     "itzjustaxis": {
       "serveur-prive": 1798555656,
@@ -10,7 +10,8 @@
       "serveur-minecraft": 1798548158
     },
     "francois19777": {
-      "serveur-minecraft": 1798558577
+      "serveur-minecraft": 1798558577,
+      "serveur-prive": 1798558588
     }
   }
 }
