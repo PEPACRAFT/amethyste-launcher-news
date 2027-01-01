@@ -1,12 +1,13 @@
 {
-  "updatedAt": "2027-01-01T19:16:16.789Z",
+  "updatedAt": "2027-01-01T19:16:26.781Z",
   "votes": {
     "itzjustaxis": {
       "serveur-prive": 1798828848,
       "serveur-minecraft": 1798828603
     },
     "lyxos_": {
-      "serveur-prive": 1798830975
+      "serveur-prive": 1798830975,
+      "serveur-minecraft": 1798830981
     }
   }
 }
